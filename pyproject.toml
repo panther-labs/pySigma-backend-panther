@@ -10,8 +10,8 @@ packages = [{ include = "sigma" }]
 readme = "README.md"
 
 [tool.poetry.dependencies]
-python = "^3.10"
-pysigma = "^1.0"
+python = "^3.11"
+pysigma = ">=1.0,<3.0"
 defusedxml = "^0.7.1"
 black = "^24.3.0"
 
@@ -19,7 +19,7 @@ black = "^24.3.0"
 pytest = "^7.2"
 pytest-cov = "^4.0"
 coverage = "^7.1.0"
-sigma-cli = "^1.0"
+sigma-cli = ">=1.0"
 isort = "^5.12"
 
 [build-system]

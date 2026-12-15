@@ -339,7 +339,7 @@ def test_selection_and_1_of_filter(backend):
         OriginalFileName:
             - 'abc'
             - 'efg'
-    condition: selection and 1 of filter
+    condition: selection and 1 of filter*
     """
 
     expected_result = """ | where p_event_time > time.ago(1d)
@@ -366,7 +366,7 @@ def test_selection_and_not_1_of_filter(backend):
         OriginalFileName:
             - 'abc'
             - 'efg'
-    condition: selection and not 1 of filter
+    condition: selection and not 1 of filter*
     """
 
     expected_result = """ | where p_event_time > time.ago(1d)
@@ -395,7 +395,7 @@ def test_selection_and_not_all_of_filter(backend):
         OriginalFileName:
             - 'abc'
             - 'efg'
-    condition: selection and not all of filter
+    condition: selection and not all of filter*
     """
 
     expected_result = """ | where p_event_time > time.ago(1d)
